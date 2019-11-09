@@ -43,16 +43,13 @@ After installation, you'll need to create an SSH Tunnel to your server to appear
 
 If you've gotten this far, I'll assume you don't need any reminders on how to connect to the server via SSH ;) However, creating an SSH tunnel takes a bit more effort than simply creating an SSH Connection.
 
-<!--DOCUSAURUS_CODE_TABS-->
-<!--Linux / OS X-->
-::: panel 
+## LINUX / OSX
 1. Open a command prompt or terminal
 2. Enter the command: `ssh <username>@<hostname.ltd> -L 8888:localhost:32400`
 3. Open your browser window and navigate to `http://localhost:8888/web`
 4. The browser will connect to your Plex server and let you know that there is an unclaimed server on your network.
-:::
-<!--Windows-->
-::: panel
+
+## WINDOWS
 1. Open up your PuTTY client again.
 2. Under gateway, enter the hostname of your server, e.g.: `yourhostname.ltd`
 3. Configure the tunnel:
