@@ -92,24 +92,23 @@ The systemd service installed by the plex package is the default one pushed by t
 
 If you intended to create your own service or modify this one, please create a secondary version in `/etc/systemd/system` as updates to the Plex package may overwrite any changes to the version controlled default file.
 
-<!--DOCUSAURUS_CODE_TABS-->
-<!--Start-->
+# Start
 ```bash
 sudo systemctl start plexmediaserver
 ```
-<!--Stop-->
+# Stop
 ```bash
 sudo systemctl stop plexmediaserver
 ```
-<!--Restart-->
+# Restart
 ```bash
 sudo systemctl restart plexmediaserver
 ```
-<!--Enable-->
+# Enable
 ```bash
 sudo systemctl enable plexmediaserver
 ```
-<!--Disable-->
+# Disable
 ```bash
 sudo systemctl disable plexmediaserver
 ```
