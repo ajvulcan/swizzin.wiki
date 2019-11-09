@@ -1,4 +1,4 @@
-# Este es el manual de ayuda para las aplicaciones disponibles en SERVIDOR HD.
+Este es el manual de ayuda para las aplicaciones disponibles en SERVIDOR HD.
 
 * Autodl
 * Bazarr
